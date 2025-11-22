@@ -16,10 +16,13 @@ if (!isset($_SESSION['user_id'])) {
 </head>
 <body>
     <div class="container">
-        <div class="bee-emoji">🐝</div>
-        <h1>Welcome, <?php echo htmlspecialchars($_SESSION['username']); ?>!</h1>
-        <p>You've successfully logged in to the Bee Hive!</p>
-        <a href="public/logout.php" class="btn">Logout</a>
+        <div class="login-form-wrapper">
+            <div class="login-form" style="align-items:center;">
+                <h2>Welcome, <?php echo htmlspecialchars($_SESSION['username']); ?>!</h2>
+                <p style="margin-bottom:24px;">You've successfully logged in.</p>
+                <a href="public/logout.php" class="btn logout" style="text-align:center;">Logout</a>
+            </div>
+        </div>
     </div>
 </body>
 </html>

@@ -41,23 +41,24 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Register - Bee Hive</title>
+    <title>Register - KENISINTECH</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
 <div class="container">
-    <div class="bee-emoji">🐝</div>
-    <h2>Register</h2>
-    <?php if ($errors): ?>
-        <div class="error"><?php echo implode('<br>', $errors); ?></div>
-    <?php endif; ?>
-    <form method="post">
-        <input type="text" name="username" placeholder="Username" required>
-        <input type="email" name="gmail" placeholder="Gmail" required>
-        <input type="password" name="password" placeholder="Password" required>
-        <button class="btn" type="submit">Register</button>
-    </form>
-    <p>Already have an account? <a href="login.php">Login</a></p>
+    <div class="login-form-wrapper">
+        <form class="login-form" method="post">
+            <h2>Register</h2>
+            <?php if ($errors): ?>
+                <div class="error"><?php echo implode('<br>', $errors); ?></div>
+            <?php endif; ?>
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="email" name="gmail" placeholder="Gmail" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button class="btn" type="submit">Register</button>
+            <p>Already have an account? <a href="login.php">Login</a></p>
+        </form>
+    </div>
 </div>
 </body>
 </html>
