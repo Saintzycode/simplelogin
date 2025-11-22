@@ -1,0 +1,70 @@
+body {
+    background: #111;
+    color: #FFD600;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    min-height: 100vh;
+}
+.container {
+    background: #222;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px #0008;
+    max-width: 350px;
+    margin: 60px auto;
+    padding: 32px 28px 24px 28px;
+    text-align: center;
+}
+.bee-emoji {
+    font-size: 3rem;
+    margin-bottom: 12px;
+}
+h1, h2 {
+    color: #FFD600;
+    margin-bottom: 18px;
+}
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+    background: #333;
+    color: #FFD600;
+    font-size: 1rem;
+}
+input::placeholder {
+    color: #FFD60099;
+}
+.btn {
+    background: #FFD600;
+    color: #111;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    margin-top: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-weight: bold;
+}
+.btn:hover {
+    background: #FFC400;
+}
+a {
+    color: #FFD600;
+    text-decoration: underline;
+}
+.error {
+    background: #ff5252;
+    color: #fff;
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+.success {
+    background: #00e676;
+    color: #111;
+    padding: 8px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
